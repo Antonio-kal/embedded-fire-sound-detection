@@ -123,6 +123,7 @@ void loop() {
 ## Operation
 
 -if temperature, flamevalue or soundlevel rise above threshold -> buzzer high
+
 -threshold and buzzer tone can be adjusted 
 
 ## Future improvements
