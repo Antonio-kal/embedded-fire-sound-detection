@@ -131,6 +131,6 @@ void loop() {
 - OLED screen
 - sending data to website
 
-## Lisence
+## Licence
 
 MIT License
