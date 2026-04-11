@@ -4,14 +4,12 @@ Arduino-based system for fire, temperature, humidity, and sound detection
 
 
 ## Photos
-
-![IMG_5473](https://github.com/user-attachments/assets/10a3acbd-aab8-480c-ac9d-57316f8946b0)
-![IMG_5472](https://github.com/user-attachments/assets/91a106e7-a41d-4e5a-9524-7b45007cb892)
-![IMG_5474](https://github.com/user-attachments/assets/e7f04275-a947-4c0d-bbb4-34ad8812056d)
-![IMG_5475](https://github.com/user-attachments/assets/1f218d0e-9bfd-42c0-9f15-a3fdb1ae94bd)
-![IMG_5476](https://github.com/user-attachments/assets/dcf5be5a-0d53-41d2-ae5a-6a2399e9e89d)
-![IMG_5477](https://github.com/user-attachments/assets/51a9d570-3ab9-4ecb-9a29-ed06e563c4bd)
-
+<img src="https://github.com/user-attachments/assets/10a3acbd-aab8-480c-ac9d-57316f8946b0" width="350">
+<img src="https://github.com/user-attachments/assets/91a106e7-a41d-4e5a-9524-7b45007cb892" width="350">
+<img src="https://github.com/user-attachments/assets/e7f04275-a947-4c0d-bbb4-34ad8812056d" width="350">
+<img src="https://github.com/user-attachments/assets/1f218d0e-9bfd-42c0-9f15-a3fdb1ae94bd" width="350">
+<img src="https://github.com/user-attachments/assets/dcf5be5a-0d53-41d2-ae5a-6a2399e9e89d" width="350">
+<img src="https://github.com/user-attachments/assets/51a9d570-3ab9-4ecb-9a29-ed06e563c4bd" width="350">
 
 
 
@@ -19,16 +17,17 @@ Arduino-based system for fire, temperature, humidity, and sound detection
 
 ## Hardware
 
-- Arduino Uno
-- DHT11 
-- Flame sensor 
-- Sound sensor 
-- Buzzer
-- Breadboard, calbes
+ - Arduino Uno
+ - DHT11 
+ - Flame sensor 
+ - Sound sensor 
+ - Buzzer
+ - Breadboard, calbes
 
 
 ## Code
 
+```cpp
 #include <DHT.h>        //library
 
 
@@ -118,7 +117,7 @@ void loop() {
 
   delay(500);  
 }
-
+```
 
 
 ## Operation
