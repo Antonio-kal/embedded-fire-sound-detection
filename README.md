@@ -22,7 +22,7 @@ Arduino-based system for fire, temperature, humidity, and sound detection
  - Flame sensor 
  - Sound sensor 
  - Buzzer
- - Breadboard, calbes
+ - Breadboard, cables
 
 
 ## Code
