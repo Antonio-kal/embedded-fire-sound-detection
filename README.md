@@ -120,7 +120,7 @@ void loop() {
 ```
 
 
-## Operation
+## Functionality
 
 -if temperature, flamevalue or soundlevel rise above threshold -> buzzer high
 
